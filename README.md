@@ -1,28 +1,29 @@
-# Waled | AI Designer & Security Specialist
+# Waled
 
-**AI Designer • Video Editor (AI & Manual) • Visual Creator**
+## AI adoption and account security for companies and schools
 
-I help companies and schools use AI safely and professionally.
+I am Waled, a cybersecurity graduate based in the UAE. I help companies and schools start using artificial intelligence in a practical, organized, and safer way, without making the technology feel complicated for their teams.
 
-## What I do
+My work brings together AI tools, account protection, and professional visual content, so a team can learn what to use, how to use it, and how to keep its accounts and information protected.
 
-- **AI Design:** images, visual content, and creative concepts
-- **Video Editing:** AI-assisted and manual editing, motion graphics, and short-form video
-- **AI Tools and Automation:** practical workflows for teams
-- **Cybersecurity:** account protection, safer systems, and simple security guidance
-- **Team Enablement:** helping companies and schools adopt AI in education, administration, customer service, marketing, and sales
+## What I help teams with
 
-## How I can help
+- **AI setup for companies and schools:** choosing suitable tools, setting up simple workflows, and explaining clear rules for safe everyday use.
+- **Account security, explained simply:** stronger passwords, two-factor authentication, safer sharing habits, and basic steps that reduce common account risks.
+- **Practical AI workflows:** useful ways to support education, administration, customer service, marketing, and sales.
+- **Team guidance:** short, clear training that helps staff use AI with confidence and good judgment.
+- **Professional visual content:** AI design, animation, and motion graphics for presentations, lessons, announcements, and social media.
+- **Video editing:** AI-assisted and manual editing for clear, polished business and educational videos.
 
-- Design professional AI visuals for your brand or project
-- Edit videos and create motion graphics for social media
-- Build practical AI workflows that save your team time
-- Train your team to use AI tools safely, without exposing accounts or data
-- Run a free introductory workshop for your team
+## Start with a free introductory workshop
+
+I offer a free one-hour introductory workshop for companies and schools. We look at where AI could help your team, what to avoid, and which simple first steps make sense for your goals.
+
+You can read more about the service here: [AI Setup for Companies and Schools](https://github.com/waleedmohmmed/ai-setup-for-companies-and-schools)
 
 ## Background
 
-Cybersecurity Graduate based in the UAE. I combine design, video, AI tools, and security in one practical skill set.
+I graduated in cyber security and also work in AI design, animation, motion graphics, and video editing. That mix helps me connect the technical side of AI with the way teams actually communicate and present their work.
 
 ## Certificates
 
@@ -32,6 +33,6 @@ Cybersecurity Graduate based in the UAE. I combine design, video, AI tools, and 
 
 ## Connect
 
-- Instagram: [@w.ere6](https://www.instagram.com/w.ere6/)
 - YouTube: [Waled on YouTube](https://www.youtube.com/channel/UCusxWp7P_dKnxWHjdNfy94g)
+- GitHub: [github.com/waleedmohmmed](https://github.com/waleedmohmmed)
 - Location: UAE
