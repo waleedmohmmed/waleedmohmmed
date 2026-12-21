@@ -24,6 +24,12 @@ I help companies and schools use AI safely and professionally.
 
 Cybersecurity Graduate based in the UAE. I combine design, video, AI tools, and security in one practical skill set.
 
+## Certificates
+
+- Pearson BTEC Level 5 Higher National Diploma in Computing (Cyber Security), Merit, Aldar Academy for Vocational Education, July 2026
+- 1 Million Prompters, Dubai Future Foundation and Dubai Centre for Artificial Intelligence
+- AI Fluency: Framework and Foundations, Claude Academy, December 2026. Verify: https://academy.claude.com/verify/147f2825741bcbc7bf6b4ff8798f264f
+
 ## Connect
 
 - Instagram: [@w.ere6](https://www.instagram.com/w.ere6/)
