@@ -21,7 +21,23 @@ Good results from AI usually come from giving it the right guidance for the righ
 
 For a company or a school, that can mean matching Skills to tasks such as lesson preparation, administration, customer replies, marketing content, or internal documents, instead of expecting one general prompt to do everything well.
 
+Some of the Skills I work with come from different websites and sources. I compare them, test what actually helps, and adapt them to the way I work. I am also learning to create Skills in my own way, shaped around real tasks instead of copied templates.
+
 I am also learning and developing AI automation, and I keep improving both the AI Skills I build and my own professional skills. The goal is simple: practical systems that save a team time while keeping quality steady and accounts protected.
+
+## Learning and development
+
+I am currently developing my Python and JavaScript skills and plan to keep building them over time. I am still learning Python, so I do not present myself as an expert in either language.
+
+What I do well at this stage is use AI thoughtfully to help me build, test, and improve small solutions while I learn. That support lets me experiment more effectively than relying only on my current coding level, and each project also teaches me more about how the code works.
+
+## Work with me
+
+I am currently looking for companies and schools that want an automation system built around a real problem in their daily work.
+
+If your team spends too much time on repeated tasks, slow replies, manual documents, or disorganized follow-up, I would like to understand the problem first and then build a practical system that fits the way you already work.
+
+I am open to working with my first automation clients, especially organizations that are ready to invest in a solution that saves time and solves a clear problem. I will be honest about what I can build, what I am still learning, and what result we can reasonably aim for.
 
 ## Start with a free introductory workshop
 
