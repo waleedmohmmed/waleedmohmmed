@@ -27,4 +27,5 @@ Cybersecurity Graduate based in the UAE. I combine design, video, AI tools, and 
 ## Connect
 
 - Instagram: [@w.ere6](https://www.instagram.com/w.ere6/)
+- YouTube: [Waled on YouTube](https://www.youtube.com/channel/UCusxWp7P_dKnxWHjdNfy94g)
 - Location: UAE
