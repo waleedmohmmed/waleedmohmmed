@@ -6,11 +6,11 @@ I help companies and schools use AI safely and professionally.
 
 ## What I do
 
-- **AI Design** — images, visual content, and creative concepts
-- **Video Editing** — AI-assisted and manual editing, motion graphics, and short-form video
-- **AI Tools & Automation** — practical workflows for teams
-- **Cybersecurity** — account protection, safer systems, and simple security guidance
-- **Team Enablement** — helping companies and schools adopt AI in education, administration, customer service, marketing, and sales
+- **AI Design:** images, visual content, and creative concepts
+- **Video Editing:** AI-assisted and manual editing, motion graphics, and short-form video
+- **AI Tools and Automation:** practical workflows for teams
+- **Cybersecurity:** account protection, safer systems, and simple security guidance
+- **Team Enablement:** helping companies and schools adopt AI in education, administration, customer service, marketing, and sales
 
 ## How I can help
 
@@ -22,7 +22,7 @@ I help companies and schools use AI safely and professionally.
 
 ## Background
 
-Cybersecurity Graduate based in the UAE, combining design, video, AI tools, and security — not one specialty, but a complete practical skill set.
+Cybersecurity Graduate based in the UAE. I combine design, video, AI tools, and security in one practical skill set.
 
 ## Connect
 
