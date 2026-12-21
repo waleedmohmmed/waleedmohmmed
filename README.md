@@ -1,16 +1,30 @@
-## Hi there 👋
+# Waled | AI Designer & Security Specialist
 
-<!--
-**waleedmohmmed/waleedmohmmed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Designer • Video Editor (AI & Manual) • Visual Creator**
 
-Here are some ideas to get you started:
+I help companies and schools use AI safely and professionally.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+
+- **AI Design** — images, visual content, and creative concepts
+- **Video Editing** — AI-assisted and manual editing, motion graphics, and short-form video
+- **AI Tools & Automation** — practical workflows for teams
+- **Cybersecurity** — account protection, safer systems, and simple security guidance
+- **Team Enablement** — helping companies and schools adopt AI in education, administration, customer service, marketing, and sales
+
+## How I can help
+
+- Design professional AI visuals for your brand or project
+- Edit videos and create motion graphics for social media
+- Build practical AI workflows that save your team time
+- Train your team to use AI tools safely, without exposing accounts or data
+- Run a free introductory workshop for your team
+
+## Background
+
+Cybersecurity Graduate based in the UAE, combining design, video, AI tools, and security — not one specialty, but a complete practical skill set.
+
+## Connect
+
+- Instagram: [@w.ere6](https://www.instagram.com/w.ere6/)
+- Location: UAE
