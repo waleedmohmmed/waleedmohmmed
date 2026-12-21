@@ -15,6 +15,14 @@ My work brings together AI tools, account protection, and professional visual co
 - **Professional visual content:** AI design, animation, and motion graphics for presentations, lessons, announcements, and social media.
 - **Video editing:** AI-assisted and manual editing for clear, polished business and educational videos.
 
+## AI Skills and Automation
+
+Good results from AI usually come from giving it the right guidance for the right task. I research and select specific AI Skills for different jobs and departments, then organize and manage those Skills so the AI works in a clearer, more accurate, and more consistent way.
+
+For a company or a school, that can mean matching Skills to tasks such as lesson preparation, administration, customer replies, marketing content, or internal documents, instead of expecting one general prompt to do everything well.
+
+I am also learning and developing AI automation, and I keep improving both the AI Skills I build and my own professional skills. The goal is simple: practical systems that save a team time while keeping quality steady and accounts protected.
+
 ## Start with a free introductory workshop
 
 I offer a free one-hour introductory workshop for companies and schools. We look at where AI could help your team, what to avoid, and which simple first steps make sense for your goals.
