@@ -13,7 +13,7 @@ My work brings together AI tools, account protection, and professional visual co
 - **Practical AI workflows:** useful ways to support education, administration, customer service, marketing, and sales.
 - **Team guidance:** short, clear training that helps staff use AI with confidence and good judgment.
 - **Professional visual content:** AI design, animation, and motion graphics for presentations, lessons, announcements, and social media.
-- **Video editing:** AI-assisted and manual editing for clear, polished business and educational videos.
+- **AI video editing with custom style Skills:** I can match the style a client asks for using Skills prepared for that style, or create a distinctive style for an idea, whatever the request. I am currently learning manual editing, and my editing work today relies on AI.
 
 ## AI Skills and Automation
 
@@ -31,6 +31,8 @@ I am currently developing my Python and JavaScript skills and plan to keep build
 
 What I do well at this stage is use AI thoughtfully to help me build, test, and improve small solutions while I learn. That support lets me experiment more effectively than relying only on my current coding level, and each project also teaches me more about how the code works.
 
+I am also trying to learn more about video editing. Manual editing is still new to me, so my current editing work relies on AI, supported by custom style Skills that help me match the look a client wants.
+
 ## Work with me
 
 I am currently looking for companies and schools that want an automation system built around a real problem in their daily work.
@@ -47,7 +49,7 @@ You can read more about the service here: [AI Setup for Companies and Schools](h
 
 ## Background
 
-I graduated in cyber security and also work in AI design, animation, motion graphics, and video editing. That mix helps me connect the technical side of AI with the way teams actually communicate and present their work.
+I graduated in cyber security and also work in AI design, animation, and motion graphics. That mix helps me connect the technical side of AI with the way teams actually communicate and present their work.
 
 ## Certificates
 
